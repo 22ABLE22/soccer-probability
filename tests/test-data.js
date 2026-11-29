@@ -57,6 +57,12 @@ for (const f of files) {
     continue;
   }
 
+  // team-names.json 之类的辅助文件不是联赛数据，直接跳过
+  if (!Array.isArray(d.teams) || !Array.isArray(d.matches)) {
+    console.log('  SKIP  ' + f + '（非联赛数据）');
+    continue;
+  }
+
   const meta = d.meta || {};
   const played = d.matches.filter(m => m.played);
   const pending = d.matches.filter(m => !m.played);

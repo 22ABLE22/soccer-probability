@@ -44,7 +44,7 @@ jobs:
         continue-on-error: true
         run: node bin/fetch-all.js
 
-      # 若上一轮有联赛失败（通常是懂球帝限流），隔几分钟再补一次
+      # 若上一轮有联赛失败（通常是上游限流），隔几分钟再补一次
       - name: Retry failed leagues
         id: fetch2
         if: steps.fetch.outcome != 'success'
