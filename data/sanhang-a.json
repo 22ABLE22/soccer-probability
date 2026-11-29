@@ -251,9 +251,9 @@
       "date": "2026-11-19",
       "home": "QM",
       "away": "航海",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "played": true
     },
     {
       "id": "m022",
@@ -261,19 +261,19 @@
       "date": "2026-11-20",
       "home": "航天",
       "away": "数统",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "played": true
     },
     {
       "id": "m023",
       "round": 5,
-      "date": "2026-11-21",
+      "date": "2026-11-29",
       "home": "力载",
       "away": "机电",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "played": true
     },
     {
       "id": "m024",
@@ -281,14 +281,14 @@
       "date": "2026-11-21",
       "home": "航空",
       "away": "自动化",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "played": true
     },
     {
       "id": "m025",
       "round": 5,
-      "date": "2026-11-22",
+      "date": "2026-11-30",
       "home": "电信",
       "away": "计算机",
       "homeGoals": null,
@@ -298,7 +298,7 @@
     {
       "id": "m026",
       "round": 6,
-      "date": "2026-11-26",
+      "date": null,
       "home": "力载",
       "away": "QM",
       "homeGoals": null,
@@ -308,7 +308,7 @@
     {
       "id": "m027",
       "round": 6,
-      "date": "2026-11-27",
+      "date": null,
       "home": "计算机",
       "away": "自动化",
       "homeGoals": null,
@@ -318,7 +318,7 @@
     {
       "id": "m028",
       "round": 6,
-      "date": "2026-11-28",
+      "date": null,
       "home": "电信",
       "away": "数统",
       "homeGoals": null,
@@ -328,7 +328,7 @@
     {
       "id": "m029",
       "round": 6,
-      "date": "2026-11-28",
+      "date": null,
       "home": "航天",
       "away": "机电",
       "homeGoals": null,
@@ -338,7 +338,7 @@
     {
       "id": "m030",
       "round": 6,
-      "date": "2026-11-29",
+      "date": null,
       "home": "航空",
       "away": "航海",
       "homeGoals": null,
@@ -347,8 +347,8 @@
     },
     {
       "id": "m031",
-      "round": 7,
-      "date": "2026-12-02",
+      "round": 6,
+      "date": null,
       "home": "电信",
       "away": "自动化",
       "homeGoals": null,
@@ -357,8 +357,8 @@
     },
     {
       "id": "m032",
-      "round": 7,
-      "date": "2026-12-03",
+      "round": 6,
+      "date": null,
       "home": "航天",
       "away": "QM",
       "homeGoals": null,
@@ -367,8 +367,8 @@
     },
     {
       "id": "m033",
-      "round": 7,
-      "date": "2026-12-04",
+      "round": 6,
+      "date": null,
       "home": "计算机",
       "away": "航海",
       "homeGoals": null,
@@ -377,8 +377,8 @@
     },
     {
       "id": "m034",
-      "round": 7,
-      "date": "2026-12-05",
+      "round": 6,
+      "date": null,
       "home": "数统",
       "away": "机电",
       "homeGoals": null,
@@ -387,8 +387,8 @@
     },
     {
       "id": "m035",
-      "round": 7,
-      "date": "2026-12-06",
+      "round": 6,
+      "date": null,
       "home": "航空",
       "away": "力载",
       "homeGoals": null,
@@ -397,7 +397,7 @@
     },
     {
       "id": "m036",
-      "round": 8,
+      "round": 6,
       "date": null,
       "home": "QM",
       "away": "数统",
@@ -407,7 +407,7 @@
     },
     {
       "id": "m037",
-      "round": 8,
+      "round": 6,
       "date": null,
       "home": "QM",
       "away": "机电",
@@ -417,7 +417,7 @@
     },
     {
       "id": "m038",
-      "round": 8,
+      "round": 6,
       "date": null,
       "home": "力载",
       "away": "自动化",
@@ -427,7 +427,7 @@
     },
     {
       "id": "m039",
-      "round": 8,
+      "round": 6,
       "date": null,
       "home": "力载",
       "away": "计算机",
@@ -437,7 +437,7 @@
     },
     {
       "id": "m040",
-      "round": 8,
+      "round": 6,
       "date": null,
       "home": "数统",
       "away": "航空",
@@ -447,7 +447,7 @@
     },
     {
       "id": "m041",
-      "round": 8,
+      "round": 6,
       "date": null,
       "home": "机电",
       "away": "电信",
@@ -457,7 +457,7 @@
     },
     {
       "id": "m042",
-      "round": 8,
+      "round": 6,
       "date": null,
       "home": "电信",
       "away": "航海",
@@ -467,7 +467,7 @@
     },
     {
       "id": "m043",
-      "round": 8,
+      "round": 6,
       "date": null,
       "home": "自动化",
       "away": "航海",
@@ -477,7 +477,7 @@
     },
     {
       "id": "m044",
-      "round": 8,
+      "round": 6,
       "date": null,
       "home": "航天",
       "away": "航空",
@@ -487,7 +487,7 @@
     },
     {
       "id": "m045",
-      "round": 8,
+      "round": 6,
       "date": null,
       "home": "航天",
       "away": "计算机",
@@ -534,9 +534,9 @@
   "meta": {
     "source": "三航杯赛程.xlsx",
     "manual": true,
-    "maxRound": 7,
-    "note": "校级联赛；10 队单循环 45 场，已排期 35 场，待排期 10 场",
-    "scheduledMatches": 35,
-    "pendingMatches": 10
+    "maxRound": 5,
+    "note": "校级联赛；10 队单循环 45 场，已排期 25 场，待排期 20 场",
+    "scheduledMatches": 25,
+    "pendingMatches": 20
   }
 }

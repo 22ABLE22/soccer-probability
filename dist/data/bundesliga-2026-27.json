@@ -983,9 +983,9 @@
       "date": "2026-11-28 03:30",
       "home": "云达不莱梅",
       "away": "门兴格拉德巴赫",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 3,
+      "awayGoals": 3,
+      "played": true
     },
     {
       "id": "54494634",
@@ -993,9 +993,9 @@
       "date": "2026-11-28 22:30",
       "home": "美因茨",
       "away": "柏林联合",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "played": true
     },
     {
       "id": "54494635",
@@ -1003,9 +1003,9 @@
       "date": "2026-11-28 22:30",
       "home": "汉堡",
       "away": "拜仁慕尼黑",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "played": true
     },
     {
       "id": "54494637",
@@ -1013,9 +1013,9 @@
       "date": "2026-11-28 22:30",
       "home": "科隆",
       "away": "埃尔沃斯贝格",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 5,
+      "awayGoals": 0,
+      "played": true
     },
     {
       "id": "54494643",
@@ -1023,9 +1023,9 @@
       "date": "2026-11-28 22:30",
       "home": "帕德博恩",
       "away": "沙尔克04",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 8,
+      "awayGoals": 1,
+      "played": true
     },
     {
       "id": "54494627",
@@ -1033,9 +1033,9 @@
       "date": "2026-11-29 01:30",
       "home": "斯图加特",
       "away": "法兰克福",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "played": true
     },
     {
       "id": "54494632",
@@ -3190,7 +3190,7 @@
   "model": {},
   "meta": {
     "source": "dongqiudi:5",
-    "fetchedAt": "2026-11-26T02:52:24.446Z",
+    "fetchedAt": "2026-11-29T08:49:14.387Z",
     "maxRound": 34,
     "url": "https://www.dongqiudi.com/data?cid=5",
     "deductions": [],
@@ -3211,13 +3211,13 @@
         "rank": 2,
         "name": "拜仁慕尼黑",
         "played": null,
-        "wins": 10,
+        "wins": 11,
         "draws": 6,
-        "losses": 4,
+        "losses": 5,
         "gf": 30,
         "ga": 10,
         "gd": 20,
-        "points": 22
+        "points": 23
       },
       {
         "rank": 3,
@@ -3259,52 +3259,100 @@
         "rank": 6,
         "name": "云达不莱梅",
         "played": null,
-        "wins": 10,
+        "wins": 11,
         "draws": 5,
-        "losses": 3,
-        "gf": 21,
-        "ga": 15,
+        "losses": 4,
+        "gf": 24,
+        "ga": 18,
         "gd": 6,
-        "points": 18
+        "points": 19
       },
       {
         "rank": 7,
         "name": "法兰克福",
         "played": null,
-        "wins": 10,
+        "wins": 11,
         "draws": 4,
-        "losses": 3,
-        "gf": 16,
-        "ga": 20,
+        "losses": 4,
+        "gf": 18,
+        "ga": 22,
         "gd": -4,
-        "points": 15
+        "points": 16
       },
       {
         "rank": 8,
         "name": "斯图加特",
         "played": null,
-        "wins": 10,
+        "wins": 11,
         "draws": 4,
-        "losses": 1,
-        "gf": 15,
-        "ga": 15,
+        "losses": 2,
+        "gf": 17,
+        "ga": 17,
         "gd": 0,
-        "points": 13
+        "points": 14
       },
       {
         "rank": 9,
-        "name": "埃尔沃斯贝格",
+        "name": "科隆",
         "played": null,
-        "wins": 10,
-        "draws": 4,
-        "losses": 1,
-        "gf": 17,
-        "ga": 19,
-        "gd": -2,
+        "wins": 11,
+        "draws": 3,
+        "losses": 4,
+        "gf": 16,
+        "ga": 15,
+        "gd": 1,
         "points": 13
       },
       {
         "rank": 10,
+        "name": "帕德博恩",
+        "played": null,
+        "wins": 11,
+        "draws": 3,
+        "losses": 4,
+        "gf": 16,
+        "ga": 16,
+        "gd": 0,
+        "points": 13
+      },
+      {
+        "rank": 11,
+        "name": "美因茨",
+        "played": null,
+        "wins": 11,
+        "draws": 4,
+        "losses": 1,
+        "gf": 21,
+        "ga": 23,
+        "gd": -2,
+        "points": 13
+      },
+      {
+        "rank": 12,
+        "name": "埃尔沃斯贝格",
+        "played": null,
+        "wins": 11,
+        "draws": 4,
+        "losses": 1,
+        "gf": 17,
+        "ga": 24,
+        "gd": -7,
+        "points": 13
+      },
+      {
+        "rank": 13,
+        "name": "汉堡",
+        "played": null,
+        "wins": 11,
+        "draws": 4,
+        "losses": 1,
+        "gf": 10,
+        "ga": 24,
+        "gd": -14,
+        "points": 13
+      },
+      {
+        "rank": 14,
         "name": "奥格斯堡",
         "played": null,
         "wins": 10,
@@ -3316,7 +3364,7 @@
         "points": 12
       },
       {
-        "rank": 11,
+        "rank": 15,
         "name": "霍芬海姆",
         "played": null,
         "wins": 10,
@@ -3328,88 +3376,40 @@
         "points": 12
       },
       {
-        "rank": 12,
-        "name": "汉堡",
-        "played": null,
-        "wins": 10,
-        "draws": 4,
-        "losses": 0,
-        "gf": 10,
-        "ga": 24,
-        "gd": -14,
-        "points": 12
-      },
-      {
-        "rank": 13,
-        "name": "美因茨",
-        "played": null,
-        "wins": 10,
-        "draws": 3,
-        "losses": 1,
-        "gf": 19,
-        "ga": 22,
-        "gd": -3,
-        "points": 10
-      },
-      {
-        "rank": 14,
-        "name": "科隆",
-        "played": null,
-        "wins": 10,
-        "draws": 2,
-        "losses": 4,
-        "gf": 11,
-        "ga": 15,
-        "gd": -4,
-        "points": 10
-      },
-      {
-        "rank": 15,
-        "name": "帕德博恩",
-        "played": null,
-        "wins": 10,
-        "draws": 2,
-        "losses": 4,
-        "gf": 8,
-        "ga": 15,
-        "gd": -7,
-        "points": 10
-      },
-      {
         "rank": 16,
         "name": "沙尔克04",
         "played": null,
-        "wins": 10,
+        "wins": 11,
         "draws": 1,
         "losses": 4,
-        "gf": 5,
-        "ga": 11,
-        "gd": -6,
+        "gf": 6,
+        "ga": 19,
+        "gd": -13,
         "points": 7
       },
       {
         "rank": 17,
         "name": "柏林联合",
         "played": null,
-        "wins": 10,
+        "wins": 11,
         "draws": 1,
         "losses": 4,
-        "gf": 8,
-        "ga": 26,
-        "gd": -18,
+        "gf": 9,
+        "ga": 28,
+        "gd": -19,
         "points": 7
       },
       {
         "rank": 18,
         "name": "门兴格拉德巴赫",
         "played": null,
-        "wins": 10,
+        "wins": 11,
         "draws": 1,
-        "losses": 1,
-        "gf": 12,
-        "ga": 26,
+        "losses": 2,
+        "gf": 15,
+        "ga": 29,
         "gd": -14,
-        "points": 4
+        "points": 5
       }
     ]
   }
