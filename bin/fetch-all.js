@@ -58,6 +58,8 @@ const LEAGUES = [
     closed: true,
     extraSlots: [{ from: 1, to: 3, type: 'afc', label: '亚冠区' }],
     tiebreak: ['points', 'h2hPoints', 'h2hGd', 'h2hGf', 'gd', 'gf', 'wins'] },
+  // 欧洲五大联赛：有 espn 字段就走 ESPN（见 fetchLeagueEspn），cid 仅作为历史来源记录保留。
+  // 中超若要迁到 ESPN 可加 espn: 'chn.1'（中甲没有对应频道，只能继续用懂球帝）。
   { key: 'epl', cid: 4, espn: 'eng.1', name: '英超', season: '2026-27', relegation: 3,
     extraSlots: [{ from: 1, to: 4, type: 'ucl', label: '欧冠区' }, { from: 5, to: 5, type: 'uel', label: '欧联区' }],
     tiebreak: ['points', 'gd', 'gf', 'h2hPoints', 'h2hAwayGoals', 'wins'] },
