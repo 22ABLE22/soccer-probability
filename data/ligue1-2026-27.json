@@ -3181,7 +3181,7 @@
   "model": {},
   "meta": {
     "source": "espn:fra.1",
-    "fetchedAt": "2026-11-29T09:16:14.051Z",
+    "fetchedAt": "2026-11-29T09:22:58.862Z",
     "maxRound": 34,
     "url": "https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings",
     "deductions": [],

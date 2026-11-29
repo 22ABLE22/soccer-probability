@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-29T09:16:33.878Z",
+  "updatedAt": "2026-11-29T09:22:59.664Z",
   "ok": [
     "china-l1",
     "csl",
+    "epl",
     "laliga",
     "seriea",
     "bundesliga",
-    "ligue1",
-    "epl"
+    "ligue1"
   ],
   "failed": [],
   "warn": []
