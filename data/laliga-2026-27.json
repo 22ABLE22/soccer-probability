@@ -1441,9 +1441,9 @@
       "date": "2026-11-29 21:00",
       "home": "瓦伦西亚",
       "away": "奥萨苏纳",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "played": true
     },
     {
       "id": "54493466",
@@ -1451,9 +1451,9 @@
       "date": "2026-11-29 23:15",
       "home": "拉科鲁尼亚",
       "away": "巴塞罗那",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 1,
+      "awayGoals": 5,
+      "played": true
     },
     {
       "id": "54493464",
@@ -1461,9 +1461,9 @@
       "date": "2026-11-30 01:30",
       "home": "塞尔塔",
       "away": "比利亚雷亚尔",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "played": true
     },
     {
       "id": "54493478",
@@ -1471,9 +1471,9 @@
       "date": "2026-11-30 04:00",
       "home": "皇家社会",
       "away": "塞维利亚",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 2,
+      "awayGoals": 4,
+      "played": true
     },
     {
       "id": "54493469",
@@ -1481,9 +1481,9 @@
       "date": "2026-12-01 04:00",
       "home": "西班牙人",
       "away": "赫塔费",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "played": true
     },
     {
       "id": "54493489",
@@ -3931,7 +3931,7 @@
   "model": {},
   "meta": {
     "source": "espn:esp.1",
-    "fetchedAt": "2026-11-29T09:22:46.628Z",
+    "fetchedAt": "2026-12-02T16:03:54.833Z",
     "maxRound": 38,
     "url": "https://site.api.espn.com/apis/v2/sports/soccer/esp.1/standings",
     "deductions": [],
@@ -3939,14 +3939,14 @@
       {
         "rank": 1,
         "name": "巴塞罗那",
-        "played": 13,
-        "wins": 12,
+        "played": 14,
+        "wins": 13,
         "draws": 0,
         "losses": 1,
-        "gf": 51,
-        "ga": 15,
-        "gd": 36,
-        "points": 36
+        "gf": 56,
+        "ga": 16,
+        "gd": 40,
+        "points": 39
       },
       {
         "rank": 2,
@@ -3986,18 +3986,30 @@
       },
       {
         "rank": 5,
-        "name": "皇家社会",
-        "played": 13,
-        "wins": 7,
-        "draws": 1,
-        "losses": 5,
-        "gf": 23,
-        "ga": 23,
+        "name": "塞维利亚",
+        "played": 14,
+        "wins": 6,
+        "draws": 4,
+        "losses": 4,
+        "gf": 22,
+        "ga": 22,
         "gd": 0,
         "points": 22
       },
       {
         "rank": 6,
+        "name": "皇家社会",
+        "played": 14,
+        "wins": 7,
+        "draws": 1,
+        "losses": 6,
+        "gf": 25,
+        "ga": 27,
+        "gd": -2,
+        "points": 22
+      },
+      {
+        "rank": 7,
         "name": "桑坦德竞技",
         "played": 14,
         "wins": 6,
@@ -4009,7 +4021,7 @@
         "points": 20
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "毕尔巴鄂竞技",
         "played": 13,
         "wins": 5,
@@ -4021,7 +4033,7 @@
         "points": 19
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "阿拉维斯",
         "played": 14,
         "wins": 5,
@@ -4033,55 +4045,55 @@
         "points": 19
       },
       {
-        "rank": 9,
-        "name": "塞维利亚",
-        "played": 13,
-        "wins": 5,
-        "draws": 4,
-        "losses": 4,
-        "gf": 18,
-        "ga": 20,
-        "gd": -2,
-        "points": 19
-      },
-      {
         "rank": 10,
         "name": "比利亚雷亚尔",
-        "played": 13,
-        "wins": 4,
+        "played": 14,
+        "wins": 5,
         "draws": 3,
         "losses": 6,
-        "gf": 19,
-        "ga": 18,
-        "gd": 1,
-        "points": 15
+        "gf": 21,
+        "ga": 19,
+        "gd": 2,
+        "points": 18
       },
       {
         "rank": 11,
         "name": "西班牙人",
-        "played": 13,
+        "played": 14,
         "wins": 4,
-        "draws": 3,
+        "draws": 4,
         "losses": 6,
         "gf": 14,
         "ga": 14,
         "gd": 0,
-        "points": 15
+        "points": 16
       },
       {
         "rank": 12,
-        "name": "拉科鲁尼亚",
-        "played": 13,
-        "wins": 3,
-        "draws": 6,
-        "losses": 4,
-        "gf": 16,
-        "ga": 17,
-        "gd": -1,
-        "points": 15
+        "name": "奥萨苏纳",
+        "played": 14,
+        "wins": 4,
+        "draws": 4,
+        "losses": 6,
+        "gf": 14,
+        "ga": 24,
+        "gd": -10,
+        "points": 16
       },
       {
         "rank": 13,
+        "name": "拉科鲁尼亚",
+        "played": 14,
+        "wins": 3,
+        "draws": 6,
+        "losses": 5,
+        "gf": 17,
+        "ga": 22,
+        "gd": -5,
+        "points": 15
+      },
+      {
+        "rank": 14,
         "name": "巴列卡诺",
         "played": 13,
         "wins": 4,
@@ -4093,31 +4105,43 @@
         "points": 15
       },
       {
-        "rank": 14,
-        "name": "奥萨苏纳",
-        "played": 13,
-        "wins": 4,
-        "draws": 3,
-        "losses": 6,
-        "gf": 13,
-        "ga": 23,
-        "gd": -10,
-        "points": 15
-      },
-      {
         "rank": 15,
         "name": "塞尔塔",
-        "played": 13,
+        "played": 14,
         "wins": 2,
         "draws": 7,
-        "losses": 4,
-        "gf": 11,
-        "ga": 12,
-        "gd": -1,
+        "losses": 5,
+        "gf": 12,
+        "ga": 14,
+        "gd": -2,
         "points": 13
       },
       {
         "rank": 16,
+        "name": "瓦伦西亚",
+        "played": 14,
+        "wins": 3,
+        "draws": 4,
+        "losses": 7,
+        "gf": 10,
+        "ga": 21,
+        "gd": -11,
+        "points": 13
+      },
+      {
+        "rank": 17,
+        "name": "赫塔费",
+        "played": 14,
+        "wins": 3,
+        "draws": 4,
+        "losses": 7,
+        "gf": 8,
+        "ga": 21,
+        "gd": -13,
+        "points": 13
+      },
+      {
+        "rank": 18,
         "name": "莱万特",
         "played": 14,
         "wins": 2,
@@ -4126,30 +4150,6 @@
         "gf": 18,
         "ga": 25,
         "gd": -7,
-        "points": 12
-      },
-      {
-        "rank": 17,
-        "name": "瓦伦西亚",
-        "played": 13,
-        "wins": 3,
-        "draws": 3,
-        "losses": 7,
-        "gf": 9,
-        "ga": 20,
-        "gd": -11,
-        "points": 12
-      },
-      {
-        "rank": 18,
-        "name": "赫塔费",
-        "played": 13,
-        "wins": 3,
-        "draws": 3,
-        "losses": 7,
-        "gf": 8,
-        "ga": 21,
-        "gd": -13,
         "points": 12
       },
       {
