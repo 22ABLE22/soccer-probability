@@ -1491,9 +1491,9 @@
       "date": "2026-12-05 04:00",
       "home": "阿拉维斯",
       "away": "西班牙人",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "played": true
     },
     {
       "id": "54493496",
@@ -2291,9 +2291,9 @@
       "date": "2026-12-03 02:00",
       "home": "皇家社会",
       "away": "皇家马德里",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 0,
+      "awayGoals": 4,
+      "played": true
     },
     {
       "id": "54493436",
@@ -2301,9 +2301,9 @@
       "date": "2026-12-03 04:30",
       "home": "巴塞罗那",
       "away": "马德里竞技",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "played": true
     },
     {
       "id": "54493430",
@@ -3931,7 +3931,7 @@
   "model": {},
   "meta": {
     "source": "espn:esp.1",
-    "fetchedAt": "2026-12-02T16:03:54.833Z",
+    "fetchedAt": "2026-12-05T02:24:43.910Z",
     "maxRound": 38,
     "url": "https://site.api.espn.com/apis/v2/sports/soccer/esp.1/standings",
     "deductions": [],
@@ -3939,38 +3939,38 @@
       {
         "rank": 1,
         "name": "巴塞罗那",
-        "played": 14,
-        "wins": 13,
+        "played": 15,
+        "wins": 14,
         "draws": 0,
         "losses": 1,
-        "gf": 56,
-        "ga": 16,
-        "gd": 40,
-        "points": 39
+        "gf": 58,
+        "ga": 17,
+        "gd": 41,
+        "points": 42
       },
       {
         "rank": 2,
-        "name": "马德里竞技",
-        "played": 14,
-        "wins": 11,
-        "draws": 1,
-        "losses": 2,
-        "gf": 29,
-        "ga": 12,
-        "gd": 17,
-        "points": 34
+        "name": "皇家马德里",
+        "played": 15,
+        "wins": 12,
+        "draws": 0,
+        "losses": 3,
+        "gf": 38,
+        "ga": 13,
+        "gd": 25,
+        "points": 36
       },
       {
         "rank": 3,
-        "name": "皇家马德里",
-        "played": 14,
+        "name": "马德里竞技",
+        "played": 15,
         "wins": 11,
-        "draws": 0,
+        "draws": 1,
         "losses": 3,
-        "gf": 34,
-        "ga": 13,
-        "gd": 21,
-        "points": 33
+        "gf": 30,
+        "ga": 14,
+        "gd": 16,
+        "points": 34
       },
       {
         "rank": 4,
@@ -3999,17 +3999,29 @@
       {
         "rank": 6,
         "name": "皇家社会",
-        "played": 14,
+        "played": 15,
         "wins": 7,
         "draws": 1,
-        "losses": 6,
+        "losses": 7,
         "gf": 25,
-        "ga": 27,
-        "gd": -2,
+        "ga": 31,
+        "gd": -6,
         "points": 22
       },
       {
         "rank": 7,
+        "name": "阿拉维斯",
+        "played": 15,
+        "wins": 5,
+        "draws": 5,
+        "losses": 5,
+        "gf": 22,
+        "ga": 21,
+        "gd": 1,
+        "points": 20
+      },
+      {
+        "rank": 8,
         "name": "桑坦德竞技",
         "played": 14,
         "wins": 6,
@@ -4021,7 +4033,7 @@
         "points": 20
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "毕尔巴鄂竞技",
         "played": 13,
         "wins": 5,
@@ -4030,18 +4042,6 @@
         "gf": 19,
         "ga": 15,
         "gd": 4,
-        "points": 19
-      },
-      {
-        "rank": 9,
-        "name": "阿拉维斯",
-        "played": 14,
-        "wins": 5,
-        "draws": 4,
-        "losses": 5,
-        "gf": 20,
-        "ga": 19,
-        "gd": 1,
         "points": 19
       },
       {
@@ -4059,14 +4059,14 @@
       {
         "rank": 11,
         "name": "西班牙人",
-        "played": 14,
+        "played": 15,
         "wins": 4,
-        "draws": 4,
+        "draws": 5,
         "losses": 6,
-        "gf": 14,
-        "ga": 14,
+        "gf": 16,
+        "ga": 16,
         "gd": 0,
-        "points": 16
+        "points": 17
       },
       {
         "rank": 12,

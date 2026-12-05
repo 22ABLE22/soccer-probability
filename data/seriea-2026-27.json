@@ -1391,9 +1391,9 @@
       "date": "2026-12-05 03:45",
       "home": "博洛尼亚",
       "away": "罗马",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "played": true
     },
     {
       "id": "54471014",
@@ -3931,7 +3931,7 @@
   "model": {},
   "meta": {
     "source": "espn:ita.1",
-    "fetchedAt": "2026-12-02T16:03:58.769Z",
+    "fetchedAt": "2026-12-05T02:24:49.554Z",
     "maxRound": 38,
     "url": "https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings",
     "deductions": [],
@@ -3951,13 +3951,13 @@
       {
         "rank": 2,
         "name": "罗马",
-        "played": 13,
+        "played": 14,
         "wins": 10,
         "draws": 3,
-        "losses": 0,
+        "losses": 1,
         "gf": 40,
-        "ga": 11,
-        "gd": 29,
+        "ga": 12,
+        "gd": 28,
         "points": 33
       },
       {
@@ -4010,6 +4010,18 @@
       },
       {
         "rank": 7,
+        "name": "博洛尼亚",
+        "played": 14,
+        "wins": 6,
+        "draws": 4,
+        "losses": 4,
+        "gf": 18,
+        "ga": 15,
+        "gd": 3,
+        "points": 22
+      },
+      {
+        "rank": 8,
         "name": "尤文图斯",
         "played": 13,
         "wins": 6,
@@ -4021,7 +4033,7 @@
         "points": 21
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "那不勒斯",
         "played": 13,
         "wins": 5,
@@ -4030,18 +4042,6 @@
         "gf": 19,
         "ga": 14,
         "gd": 5,
-        "points": 19
-      },
-      {
-        "rank": 9,
-        "name": "博洛尼亚",
-        "played": 13,
-        "wins": 5,
-        "draws": 4,
-        "losses": 4,
-        "gf": 17,
-        "ga": 15,
-        "gd": 2,
         "points": 19
       },
       {

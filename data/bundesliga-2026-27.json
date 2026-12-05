@@ -1073,9 +1073,9 @@
       "date": "2026-12-05 03:30",
       "home": "拜仁慕尼黑",
       "away": "帕德博恩",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "played": true
     },
     {
       "id": "54494657",
@@ -3190,13 +3190,25 @@
   "model": {},
   "meta": {
     "source": "espn:ger.1",
-    "fetchedAt": "2026-12-02T16:04:02.899Z",
+    "fetchedAt": "2026-12-05T02:24:54.614Z",
     "maxRound": 34,
     "url": "https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings",
     "deductions": [],
     "officialTable": [
       {
         "rank": 1,
+        "name": "拜仁慕尼黑",
+        "played": 12,
+        "wins": 7,
+        "draws": 5,
+        "losses": 0,
+        "gf": 31,
+        "ga": 10,
+        "gd": 21,
+        "points": 26
+      },
+      {
+        "rank": 2,
         "name": "多特蒙德",
         "played": 11,
         "wins": 7,
@@ -3206,18 +3218,6 @@
         "ga": 9,
         "gd": 9,
         "points": 24
-      },
-      {
-        "rank": 2,
-        "name": "拜仁慕尼黑",
-        "played": 11,
-        "wins": 6,
-        "draws": 5,
-        "losses": 0,
-        "gf": 30,
-        "ga": 10,
-        "gd": 20,
-        "points": 23
       },
       {
         "rank": 3,
@@ -3318,13 +3318,13 @@
       {
         "rank": 11,
         "name": "帕德博恩",
-        "played": 11,
+        "played": 12,
         "wins": 3,
         "draws": 4,
-        "losses": 4,
+        "losses": 5,
         "gf": 16,
-        "ga": 16,
-        "gd": 0,
+        "ga": 17,
+        "gd": -1,
         "points": 13
       },
       {

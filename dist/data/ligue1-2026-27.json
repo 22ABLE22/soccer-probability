@@ -1163,9 +1163,9 @@
       "date": "2026-12-05 03:45",
       "home": "图卢兹",
       "away": "巴黎圣日耳曼",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "played": true
     },
     {
       "id": "54473956",
@@ -3181,7 +3181,7 @@
   "model": {},
   "meta": {
     "source": "espn:fra.1",
-    "fetchedAt": "2026-12-02T16:04:06.999Z",
+    "fetchedAt": "2026-12-05T02:24:59.832Z",
     "maxRound": 34,
     "url": "https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings",
     "deductions": [],
@@ -3189,14 +3189,14 @@
       {
         "rank": 1,
         "name": "巴黎圣日耳曼",
-        "played": 12,
-        "wins": 9,
+        "played": 13,
+        "wins": 10,
         "draws": 2,
         "losses": 1,
-        "gf": 27,
+        "gf": 29,
         "ga": 12,
-        "gd": 15,
-        "points": 29
+        "gd": 17,
+        "points": 32
       },
       {
         "rank": 2,
@@ -3297,13 +3297,13 @@
       {
         "rank": 10,
         "name": "图卢兹",
-        "played": 12,
+        "played": 13,
         "wins": 4,
         "draws": 5,
-        "losses": 3,
+        "losses": 4,
         "gf": 19,
-        "ga": 17,
-        "gd": 2,
+        "ga": 19,
+        "gd": 0,
         "points": 17
       },
       {
