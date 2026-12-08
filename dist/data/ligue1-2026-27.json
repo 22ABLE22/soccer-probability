@@ -1173,9 +1173,9 @@
       "date": "2026-12-06 00:15",
       "home": "里尔",
       "away": "欧塞尔",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "played": true
     },
     {
       "id": "54473955",
@@ -1183,9 +1183,9 @@
       "date": "2026-12-06 03:45",
       "home": "朗斯",
       "away": "勒阿弗尔",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "played": true
     },
     {
       "id": "54473958",
@@ -1193,9 +1193,9 @@
       "date": "2026-12-06 03:45",
       "home": "摩纳哥",
       "away": "昂热",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "played": true
     },
     {
       "id": "54473959",
@@ -1203,9 +1203,9 @@
       "date": "2026-12-06 03:45",
       "home": "巴黎FC",
       "away": "勒芒",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "played": true
     },
     {
       "id": "54473961",
@@ -1213,9 +1213,9 @@
       "date": "2026-12-06 03:45",
       "home": "斯特拉斯堡",
       "away": "洛里昂",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "played": true
     },
     {
       "id": "54473963",
@@ -1223,9 +1223,9 @@
       "date": "2026-12-06 22:00",
       "home": "特鲁瓦",
       "away": "里昂",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "played": true
     },
     {
       "id": "54473960",
@@ -1233,9 +1233,9 @@
       "date": "2026-12-07 00:15",
       "home": "雷恩",
       "away": "布雷斯特",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 4,
+      "awayGoals": 3,
+      "played": true
     },
     {
       "id": "54473957",
@@ -1243,9 +1243,9 @@
       "date": "2026-12-07 03:45",
       "home": "马赛",
       "away": "尼斯",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "played": true
     },
     {
       "id": "54473965",
@@ -3181,7 +3181,7 @@
   "model": {},
   "meta": {
     "source": "espn:fra.1",
-    "fetchedAt": "2026-12-05T02:24:59.832Z",
+    "fetchedAt": "2026-12-08T06:44:36.510Z",
     "maxRound": 34,
     "url": "https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings",
     "deductions": [],
@@ -3200,102 +3200,126 @@
       },
       {
         "rank": 2,
+        "name": "马赛",
+        "played": 13,
+        "wins": 8,
+        "draws": 0,
+        "losses": 5,
+        "gf": 27,
+        "ga": 17,
+        "gd": 10,
+        "points": 24
+      },
+      {
+        "rank": 3,
         "name": "巴黎FC",
-        "played": 12,
+        "played": 13,
         "wins": 7,
-        "draws": 2,
+        "draws": 3,
         "losses": 3,
         "gf": 21,
         "ga": 11,
         "gd": 10,
-        "points": 23
-      },
-      {
-        "rank": 3,
-        "name": "马赛",
-        "played": 12,
-        "wins": 7,
-        "draws": 0,
-        "losses": 5,
-        "gf": 26,
-        "ga": 17,
-        "gd": 9,
-        "points": 21
+        "points": 24
       },
       {
         "rank": 4,
-        "name": "布雷斯特",
-        "played": 12,
-        "wins": 6,
-        "draws": 3,
-        "losses": 3,
-        "gf": 20,
-        "ga": 12,
-        "gd": 8,
-        "points": 21
+        "name": "里昂",
+        "played": 13,
+        "wins": 7,
+        "draws": 2,
+        "losses": 4,
+        "gf": 19,
+        "ga": 13,
+        "gd": 6,
+        "points": 23
       },
       {
         "rank": 5,
-        "name": "里尔",
-        "played": 12,
+        "name": "摩纳哥",
+        "played": 13,
         "wins": 6,
-        "draws": 3,
-        "losses": 3,
-        "gf": 15,
-        "ga": 10,
+        "draws": 5,
+        "losses": 2,
+        "gf": 19,
+        "ga": 14,
         "gd": 5,
-        "points": 21
+        "points": 23
       },
       {
         "rank": 6,
-        "name": "尼斯",
-        "played": 12,
+        "name": "里尔",
+        "played": 13,
         "wins": 6,
-        "draws": 2,
-        "losses": 4,
-        "gf": 21,
-        "ga": 16,
+        "draws": 4,
+        "losses": 3,
+        "gf": 16,
+        "ga": 11,
         "gd": 5,
-        "points": 20
+        "points": 22
       },
       {
         "rank": 7,
-        "name": "里昂",
-        "played": 12,
+        "name": "布雷斯特",
+        "played": 13,
         "wins": 6,
-        "draws": 2,
+        "draws": 3,
         "losses": 4,
-        "gf": 17,
-        "ga": 12,
-        "gd": 5,
-        "points": 20
+        "gf": 23,
+        "ga": 16,
+        "gd": 7,
+        "points": 21
       },
       {
         "rank": 8,
-        "name": "摩纳哥",
-        "played": 12,
-        "wins": 5,
-        "draws": 5,
-        "losses": 2,
-        "gf": 17,
-        "ga": 13,
+        "name": "尼斯",
+        "played": 13,
+        "wins": 6,
+        "draws": 2,
+        "losses": 5,
+        "gf": 21,
+        "ga": 17,
         "gd": 4,
         "points": 20
       },
       {
         "rank": 9,
-        "name": "朗斯",
-        "played": 12,
-        "wins": 5,
+        "name": "雷恩",
+        "played": 13,
+        "wins": 6,
         "draws": 2,
         "losses": 5,
-        "gf": 23,
-        "ga": 18,
-        "gd": 5,
-        "points": 17
+        "gf": 28,
+        "ga": 28,
+        "gd": 0,
+        "points": 20
       },
       {
         "rank": 10,
+        "name": "洛里昂",
+        "played": 13,
+        "wins": 5,
+        "draws": 4,
+        "losses": 4,
+        "gf": 12,
+        "ga": 11,
+        "gd": 1,
+        "points": 19
+      },
+      {
+        "rank": 11,
+        "name": "朗斯",
+        "played": 13,
+        "wins": 5,
+        "draws": 2,
+        "losses": 6,
+        "gf": 23,
+        "ga": 19,
+        "gd": 4,
+        "points": 17
+      },
+      {
+        "rank": 12,
         "name": "图卢兹",
         "played": 13,
         "wins": 4,
@@ -3307,100 +3331,76 @@
         "points": 17
       },
       {
-        "rank": 11,
-        "name": "雷恩",
-        "played": 12,
-        "wins": 5,
-        "draws": 2,
-        "losses": 5,
-        "gf": 24,
-        "ga": 25,
-        "gd": -1,
-        "points": 17
-      },
-      {
-        "rank": 12,
-        "name": "洛里昂",
-        "played": 12,
-        "wins": 4,
-        "draws": 4,
-        "losses": 4,
-        "gf": 10,
-        "ga": 11,
-        "gd": -1,
-        "points": 16
-      },
-      {
         "rank": 13,
         "name": "勒芒",
-        "played": 12,
+        "played": 13,
         "wins": 3,
-        "draws": 5,
+        "draws": 6,
         "losses": 4,
         "gf": 17,
         "ga": 22,
         "gd": -5,
-        "points": 14
+        "points": 15
       },
       {
         "rank": 14,
         "name": "斯特拉斯堡",
-        "played": 12,
+        "played": 13,
         "wins": 4,
         "draws": 1,
-        "losses": 7,
+        "losses": 8,
         "gf": 21,
-        "ga": 24,
-        "gd": -3,
+        "ga": 26,
+        "gd": -5,
         "points": 13
       },
       {
         "rank": 15,
-        "name": "特鲁瓦",
-        "played": 12,
+        "name": "欧塞尔",
+        "played": 13,
         "wins": 3,
-        "draws": 2,
+        "draws": 3,
         "losses": 7,
-        "gf": 11,
-        "ga": 22,
-        "gd": -11,
-        "points": 11
+        "gf": 15,
+        "ga": 28,
+        "gd": -13,
+        "points": 12
       },
       {
         "rank": 16,
-        "name": "欧塞尔",
-        "played": 12,
+        "name": "特鲁瓦",
+        "played": 13,
         "wins": 3,
         "draws": 2,
-        "losses": 7,
-        "gf": 14,
-        "ga": 27,
-        "gd": -13,
+        "losses": 8,
+        "gf": 12,
+        "ga": 24,
+        "gd": -12,
         "points": 11
       },
       {
         "rank": 17,
         "name": "昂热",
-        "played": 12,
+        "played": 13,
         "wins": 2,
         "draws": 2,
-        "losses": 8,
-        "gf": 11,
-        "ga": 28,
-        "gd": -17,
+        "losses": 9,
+        "gf": 12,
+        "ga": 30,
+        "gd": -18,
         "points": 8
       },
       {
         "rank": 18,
         "name": "勒阿弗尔",
-        "played": 12,
-        "wins": 0,
+        "played": 13,
+        "wins": 1,
         "draws": 2,
         "losses": 10,
-        "gf": 11,
+        "gf": 12,
         "ga": 28,
-        "gd": -17,
-        "points": 2
+        "gd": -16,
+        "points": 5
       }
     ]
   }
