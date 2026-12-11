@@ -3931,7 +3931,7 @@
   "model": {},
   "meta": {
     "source": "espn:ita.1",
-    "fetchedAt": "2026-12-08T06:44:27.446Z",
+    "fetchedAt": "2026-12-11T10:09:21.372Z",
     "maxRound": 38,
     "url": "https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings",
     "deductions": [],

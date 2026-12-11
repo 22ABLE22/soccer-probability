@@ -3190,7 +3190,7 @@
   "model": {},
   "meta": {
     "source": "espn:ger.1",
-    "fetchedAt": "2026-12-08T06:44:31.924Z",
+    "fetchedAt": "2026-12-11T10:09:25.072Z",
     "maxRound": 34,
     "url": "https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings",
     "deductions": [],
