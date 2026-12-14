@@ -1491,9 +1491,9 @@
       "date": "2026-12-12 23:00",
       "home": "富勒姆",
       "away": "布伦特福德",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "played": true
     },
     {
       "id": "54483730",
@@ -1501,9 +1501,9 @@
       "date": "2026-12-12 23:00",
       "home": "伊普斯维奇",
       "away": "纽卡斯尔联",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 0,
+      "awayGoals": 3,
+      "played": true
     },
     {
       "id": "54483734",
@@ -1511,9 +1511,9 @@
       "date": "2026-12-12 23:00",
       "home": "利物浦",
       "away": "利兹联",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "played": true
     },
     {
       "id": "54483736",
@@ -1521,9 +1521,9 @@
       "date": "2026-12-13 01:30",
       "home": "曼城",
       "away": "切尔西",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 3,
+      "awayGoals": 3,
+      "played": true
     },
     {
       "id": "54483719",
@@ -1531,9 +1531,9 @@
       "date": "2026-12-13 22:00",
       "home": "阿森纳",
       "away": "伯恩茅斯",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 4,
+      "awayGoals": 1,
+      "played": true
     },
     {
       "id": "54483721",
@@ -1541,9 +1541,9 @@
       "date": "2026-12-13 22:00",
       "home": "布莱顿",
       "away": "埃弗顿",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "played": true
     },
     {
       "id": "54483738",
@@ -1551,9 +1551,9 @@
       "date": "2026-12-13 22:00",
       "home": "桑德兰",
       "away": "诺丁汉森林",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "played": true
     },
     {
       "id": "54483723",
@@ -1561,9 +1561,9 @@
       "date": "2026-12-14 00:30",
       "home": "考文垂",
       "away": "阿斯顿维拉",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 0,
+      "awayGoals": 6,
+      "played": true
     },
     {
       "id": "54483725",
@@ -1571,9 +1571,9 @@
       "date": "2026-12-14 03:00",
       "home": "水晶宫",
       "away": "曼联",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "played": true
     },
     {
       "id": "54483728",
@@ -3930,7 +3930,7 @@
   "model": {},
   "meta": {
     "source": "espn:eng.1",
-    "fetchedAt": "2026-12-11T10:09:13.943Z",
+    "fetchedAt": "2026-12-14T08:58:07.465Z",
     "maxRound": 38,
     "url": "https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
     "deductions": [],
@@ -3938,101 +3938,125 @@
       {
         "rank": 1,
         "name": "阿森纳",
-        "played": 14,
-        "wins": 9,
+        "played": 15,
+        "wins": 10,
         "draws": 4,
         "losses": 1,
-        "gf": 21,
-        "ga": 11,
-        "gd": 10,
-        "points": 31
+        "gf": 25,
+        "ga": 12,
+        "gd": 13,
+        "points": 34
       },
       {
         "rank": 2,
         "name": "曼城",
-        "played": 14,
+        "played": 15,
         "wins": 8,
-        "draws": 3,
+        "draws": 4,
         "losses": 3,
-        "gf": 27,
-        "ga": 17,
+        "gf": 30,
+        "ga": 20,
         "gd": 10,
-        "points": 27
+        "points": 28
       },
       {
         "rank": 3,
+        "name": "布莱顿",
+        "played": 15,
+        "wins": 8,
+        "draws": 3,
+        "losses": 4,
+        "gf": 28,
+        "ga": 11,
+        "gd": 17,
+        "points": 27
+      },
+      {
+        "rank": 4,
         "name": "利物浦",
-        "played": 14,
+        "played": 15,
         "wins": 7,
-        "draws": 4,
+        "draws": 5,
         "losses": 3,
         "gf": 21,
         "ga": 15,
         "gd": 6,
-        "points": 25
-      },
-      {
-        "rank": 4,
-        "name": "布莱顿",
-        "played": 14,
-        "wins": 7,
-        "draws": 3,
-        "losses": 4,
-        "gf": 26,
-        "ga": 10,
-        "gd": 16,
-        "points": 24
+        "points": 26
       },
       {
         "rank": 5,
-        "name": "利兹联",
-        "played": 14,
+        "name": "布伦特福德",
+        "played": 15,
         "wins": 6,
-        "draws": 5,
+        "draws": 7,
+        "losses": 2,
+        "gf": 28,
+        "ga": 13,
+        "gd": 15,
+        "points": 25
+      },
+      {
+        "rank": 6,
+        "name": "利兹联",
+        "played": 15,
+        "wins": 6,
+        "draws": 6,
         "losses": 3,
         "gf": 19,
         "ga": 12,
         "gd": 7,
-        "points": 23
-      },
-      {
-        "rank": 6,
-        "name": "布伦特福德",
-        "played": 14,
-        "wins": 5,
-        "draws": 7,
-        "losses": 2,
-        "gf": 26,
-        "ga": 13,
-        "gd": 13,
-        "points": 22
+        "points": 24
       },
       {
         "rank": 7,
         "name": "切尔西",
-        "played": 14,
+        "played": 15,
         "wins": 7,
-        "draws": 1,
+        "draws": 2,
         "losses": 6,
-        "gf": 27,
-        "ga": 24,
+        "gf": 30,
+        "ga": 27,
         "gd": 3,
-        "points": 22
+        "points": 23
       },
       {
         "rank": 8,
-        "name": "伯恩茅斯",
-        "played": 14,
-        "wins": 6,
-        "draws": 4,
-        "losses": 4,
-        "gf": 20,
-        "ga": 17,
-        "gd": 3,
+        "name": "阿斯顿维拉",
+        "played": 15,
+        "wins": 5,
+        "draws": 7,
+        "losses": 3,
+        "gf": 27,
+        "ga": 23,
+        "gd": 4,
         "points": 22
       },
       {
         "rank": 9,
+        "name": "纽卡斯尔联",
+        "played": 15,
+        "wins": 6,
+        "draws": 4,
+        "losses": 5,
+        "gf": 21,
+        "ga": 20,
+        "gd": 1,
+        "points": 22
+      },
+      {
+        "rank": 10,
+        "name": "伯恩茅斯",
+        "played": 15,
+        "wins": 6,
+        "draws": 4,
+        "losses": 5,
+        "gf": 21,
+        "ga": 21,
+        "gd": 0,
+        "points": 22
+      },
+      {
+        "rank": 11,
         "name": "赫尔城",
         "played": 14,
         "wins": 5,
@@ -4044,7 +4068,7 @@
         "points": 21
       },
       {
-        "rank": 10,
+        "rank": 12,
         "name": "托特纳姆热刺",
         "played": 14,
         "wins": 5,
@@ -4056,124 +4080,100 @@
         "points": 20
       },
       {
-        "rank": 11,
-        "name": "阿斯顿维拉",
-        "played": 14,
-        "wins": 4,
-        "draws": 7,
-        "losses": 3,
-        "gf": 21,
-        "ga": 23,
-        "gd": -2,
-        "points": 19
-      },
-      {
-        "rank": 12,
-        "name": "纽卡斯尔联",
-        "played": 14,
-        "wins": 5,
-        "draws": 4,
-        "losses": 5,
-        "gf": 18,
-        "ga": 20,
-        "gd": -2,
-        "points": 19
-      },
-      {
         "rank": 13,
         "name": "埃弗顿",
-        "played": 14,
+        "played": 15,
         "wins": 4,
         "draws": 6,
-        "losses": 4,
-        "gf": 16,
-        "ga": 19,
-        "gd": -3,
+        "losses": 5,
+        "gf": 17,
+        "ga": 21,
+        "gd": -4,
         "points": 18
       },
       {
         "rank": 14,
-        "name": "考文垂",
-        "played": 14,
-        "wins": 5,
-        "draws": 0,
-        "losses": 9,
-        "gf": 16,
-        "ga": 27,
-        "gd": -11,
+        "name": "诺丁汉森林",
+        "played": 15,
+        "wins": 3,
+        "draws": 6,
+        "losses": 6,
+        "gf": 15,
+        "ga": 20,
+        "gd": -5,
         "points": 15
       },
       {
         "rank": 15,
-        "name": "诺丁汉森林",
-        "played": 14,
-        "wins": 3,
-        "draws": 5,
-        "losses": 6,
-        "gf": 13,
-        "ga": 18,
-        "gd": -5,
-        "points": 14
+        "name": "考文垂",
+        "played": 15,
+        "wins": 5,
+        "draws": 0,
+        "losses": 10,
+        "gf": 16,
+        "ga": 33,
+        "gd": -17,
+        "points": 15
       },
       {
         "rank": 16,
         "name": "富勒姆",
-        "played": 14,
+        "played": 15,
         "wins": 2,
         "draws": 7,
-        "losses": 5,
+        "losses": 6,
         "gf": 15,
-        "ga": 18,
-        "gd": -3,
+        "ga": 20,
+        "gd": -5,
         "points": 13
       },
       {
         "rank": 17,
-        "name": "伊普斯维奇",
-        "played": 14,
+        "name": "桑德兰",
+        "played": 15,
         "wins": 3,
-        "draws": 3,
+        "draws": 4,
         "losses": 8,
-        "gf": 18,
-        "ga": 28,
-        "gd": -10,
-        "points": 12
+        "gf": 12,
+        "ga": 23,
+        "gd": -11,
+        "points": 13
       },
       {
         "rank": 18,
-        "name": "桑德兰",
-        "played": 14,
+        "name": "伊普斯维奇",
+        "played": 15,
         "wins": 3,
         "draws": 3,
-        "losses": 8,
-        "gf": 10,
-        "ga": 21,
-        "gd": -11,
+        "losses": 9,
+        "gf": 18,
+        "ga": 31,
+        "gd": -13,
         "points": 12
       },
       {
         "rank": 19,
         "name": "曼联",
-        "played": 14,
+        "played": 15,
         "wins": 2,
         "draws": 5,
-        "losses": 7,
-        "gf": 18,
-        "ga": 30,
-        "gd": -12,
+        "losses": 8,
+        "gf": 19,
+        "ga": 32,
+        "gd": -13,
         "points": 11
       },
       {
         "rank": 20,
         "name": "水晶宫",
-        "played": 14,
-        "wins": 2,
+        "played": 15,
+        "wins": 3,
         "draws": 2,
         "losses": 10,
-        "gf": 18,
-        "ga": 35,
-        "gd": -17,
-        "points": 8
+        "gf": 20,
+        "ga": 36,
+        "gd": -16,
+        "points": 11
       }
     ]
   }
