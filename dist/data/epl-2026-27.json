@@ -1581,9 +1581,9 @@
       "date": "2026-12-15 04:00",
       "home": "赫尔城",
       "away": "托特纳姆热刺",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "played": true
     },
     {
       "id": "54483761",
@@ -3930,7 +3930,7 @@
   "model": {},
   "meta": {
     "source": "espn:eng.1",
-    "fetchedAt": "2026-12-14T08:58:07.465Z",
+    "fetchedAt": "2026-12-17T01:24:04.061Z",
     "maxRound": 38,
     "url": "https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
     "deductions": [],
@@ -3997,6 +3997,18 @@
       },
       {
         "rank": 6,
+        "name": "赫尔城",
+        "played": 15,
+        "wins": 6,
+        "draws": 6,
+        "losses": 3,
+        "gf": 21,
+        "ga": 14,
+        "gd": 7,
+        "points": 24
+      },
+      {
+        "rank": 7,
         "name": "利兹联",
         "played": 15,
         "wins": 6,
@@ -4008,7 +4020,7 @@
         "points": 24
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "切尔西",
         "played": 15,
         "wins": 7,
@@ -4020,7 +4032,7 @@
         "points": 23
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "阿斯顿维拉",
         "played": 15,
         "wins": 5,
@@ -4032,7 +4044,7 @@
         "points": 22
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "纽卡斯尔联",
         "played": 15,
         "wins": 6,
@@ -4044,7 +4056,7 @@
         "points": 22
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "伯恩茅斯",
         "played": 15,
         "wins": 6,
@@ -4056,27 +4068,15 @@
         "points": 22
       },
       {
-        "rank": 11,
-        "name": "赫尔城",
-        "played": 14,
-        "wins": 5,
-        "draws": 6,
-        "losses": 3,
-        "gf": 19,
-        "ga": 14,
-        "gd": 5,
-        "points": 21
-      },
-      {
         "rank": 12,
         "name": "托特纳姆热刺",
-        "played": 14,
+        "played": 15,
         "wins": 5,
         "draws": 5,
-        "losses": 4,
+        "losses": 5,
         "gf": 16,
-        "ga": 13,
-        "gd": 3,
+        "ga": 15,
+        "gd": 1,
         "points": 20
       },
       {

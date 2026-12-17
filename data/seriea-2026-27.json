@@ -1571,9 +1571,9 @@
       "date": "2026-12-15 01:30",
       "home": "亚特兰大",
       "away": "热那亚",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "played": true
     },
     {
       "id": "54471024",
@@ -1581,9 +1581,9 @@
       "date": "2026-12-15 03:45",
       "home": "尤文图斯",
       "away": "蒙扎",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "played": true
     },
     {
       "id": "54471004",
@@ -3931,7 +3931,7 @@
   "model": {},
   "meta": {
     "source": "espn:ita.1",
-    "fetchedAt": "2026-12-14T08:58:17.643Z",
+    "fetchedAt": "2026-12-17T01:24:16.499Z",
     "maxRound": 38,
     "url": "https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings",
     "deductions": [],
@@ -4011,13 +4011,13 @@
       {
         "rank": 7,
         "name": "尤文图斯",
-        "played": 14,
+        "played": 15,
         "wins": 7,
         "draws": 3,
-        "losses": 4,
-        "gf": 23,
-        "ga": 15,
-        "gd": 8,
+        "losses": 5,
+        "gf": 24,
+        "ga": 17,
+        "gd": 7,
         "points": 24
       },
       {
@@ -4034,6 +4034,18 @@
       },
       {
         "rank": 9,
+        "name": "亚特兰大",
+        "played": 15,
+        "wins": 6,
+        "draws": 4,
+        "losses": 5,
+        "gf": 28,
+        "ga": 27,
+        "gd": 1,
+        "points": 22
+      },
+      {
+        "rank": 10,
         "name": "那不勒斯",
         "played": 15,
         "wins": 5,
@@ -4045,27 +4057,15 @@
         "points": 20
       },
       {
-        "rank": 10,
-        "name": "亚特兰大",
-        "played": 14,
-        "wins": 5,
-        "draws": 4,
-        "losses": 5,
-        "gf": 25,
-        "ga": 27,
-        "gd": -2,
-        "points": 19
-      },
-      {
         "rank": 11,
         "name": "热那亚",
-        "played": 14,
+        "played": 15,
         "wins": 5,
         "draws": 2,
-        "losses": 7,
+        "losses": 8,
         "gf": 15,
-        "ga": 22,
-        "gd": -7,
+        "ga": 25,
+        "gd": -10,
         "points": 17
       },
       {
@@ -4095,14 +4095,14 @@
       {
         "rank": 14,
         "name": "蒙扎",
-        "played": 14,
-        "wins": 4,
+        "played": 15,
+        "wins": 5,
         "draws": 1,
         "losses": 9,
-        "gf": 22,
-        "ga": 29,
-        "gd": -7,
-        "points": 13
+        "gf": 24,
+        "ga": 30,
+        "gd": -6,
+        "points": 16
       },
       {
         "rank": 15,
