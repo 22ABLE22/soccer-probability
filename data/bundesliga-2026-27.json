@@ -1253,9 +1253,9 @@
       "date": "2026-12-19 03:30",
       "home": "拜仁慕尼黑",
       "away": "云达不莱梅",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "played": true
     },
     {
       "id": "54494497",
@@ -1263,9 +1263,9 @@
       "date": "2026-12-19 22:30",
       "home": "勒沃库森",
       "away": "法兰克福",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 4,
+      "awayGoals": 1,
+      "played": true
     },
     {
       "id": "54494503",
@@ -1273,9 +1273,9 @@
       "date": "2026-12-19 22:30",
       "home": "奥格斯堡",
       "away": "帕德博恩",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 3,
+      "awayGoals": 2,
+      "played": true
     },
     {
       "id": "54494511",
@@ -1283,9 +1283,9 @@
       "date": "2026-12-19 22:30",
       "home": "埃尔沃斯贝格",
       "away": "汉堡",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "played": true
     },
     {
       "id": "54494514",
@@ -1293,9 +1293,9 @@
       "date": "2026-12-19 22:30",
       "home": "美因茨",
       "away": "科隆",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "played": true
     },
     {
       "id": "54494494",
@@ -1303,9 +1303,9 @@
       "date": "2026-12-20 01:30",
       "home": "RB莱比锡",
       "away": "多特蒙德",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "played": true
     },
     {
       "id": "54494500",
@@ -3190,37 +3190,49 @@
   "model": {},
   "meta": {
     "source": "espn:ger.1",
-    "fetchedAt": "2026-12-17T01:24:23.007Z",
+    "fetchedAt": "2026-12-19T22:58:16.814Z",
     "maxRound": 34,
     "url": "https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings",
     "deductions": [],
     "officialTable": [
       {
         "rank": 1,
-        "name": "多特蒙德",
-        "played": 13,
-        "wins": 9,
-        "draws": 3,
-        "losses": 1,
-        "gf": 23,
-        "ga": 11,
-        "gd": 12,
-        "points": 30
+        "name": "勒沃库森",
+        "played": 14,
+        "wins": 10,
+        "draws": 1,
+        "losses": 3,
+        "gf": 36,
+        "ga": 20,
+        "gd": 16,
+        "points": 31
       },
       {
         "rank": 2,
-        "name": "勒沃库森",
-        "played": 13,
+        "name": "多特蒙德",
+        "played": 14,
         "wins": 9,
-        "draws": 1,
-        "losses": 3,
-        "gf": 32,
-        "ga": 19,
-        "gd": 13,
-        "points": 28
+        "draws": 3,
+        "losses": 2,
+        "gf": 23,
+        "ga": 13,
+        "gd": 10,
+        "points": 30
       },
       {
         "rank": 3,
+        "name": "拜仁慕尼黑",
+        "played": 14,
+        "wins": 8,
+        "draws": 5,
+        "losses": 1,
+        "gf": 34,
+        "ga": 13,
+        "gd": 21,
+        "points": 29
+      },
+      {
+        "rank": 4,
         "name": "弗赖堡",
         "played": 13,
         "wins": 8,
@@ -3232,79 +3244,79 @@
         "points": 27
       },
       {
-        "rank": 4,
-        "name": "拜仁慕尼黑",
-        "played": 13,
-        "wins": 7,
-        "draws": 5,
-        "losses": 1,
-        "gf": 32,
-        "ga": 13,
-        "gd": 19,
-        "points": 26
-      },
-      {
         "rank": 5,
         "name": "RB莱比锡",
-        "played": 13,
-        "wins": 7,
+        "played": 14,
+        "wins": 8,
         "draws": 1,
         "losses": 5,
-        "gf": 36,
+        "gf": 38,
         "ga": 23,
-        "gd": 13,
-        "points": 22
+        "gd": 15,
+        "points": 25
       },
       {
         "rank": 6,
-        "name": "法兰克福",
-        "played": 13,
-        "wins": 5,
-        "draws": 5,
-        "losses": 3,
-        "gf": 22,
-        "ga": 25,
-        "gd": -3,
-        "points": 20
+        "name": "奥格斯堡",
+        "played": 14,
+        "wins": 6,
+        "draws": 3,
+        "losses": 5,
+        "gf": 34,
+        "ga": 27,
+        "gd": 7,
+        "points": 21
       },
       {
         "rank": 7,
-        "name": "云达不莱梅",
-        "played": 13,
-        "wins": 5,
-        "draws": 4,
-        "losses": 4,
-        "gf": 25,
-        "ga": 23,
-        "gd": 2,
-        "points": 19
+        "name": "埃尔沃斯贝格",
+        "played": 14,
+        "wins": 6,
+        "draws": 2,
+        "losses": 6,
+        "gf": 27,
+        "ga": 28,
+        "gd": -1,
+        "points": 20
       },
       {
         "rank": 8,
-        "name": "埃尔沃斯贝格",
-        "played": 13,
-        "wins": 6,
-        "draws": 1,
-        "losses": 6,
-        "gf": 26,
-        "ga": 27,
-        "gd": -1,
-        "points": 19
+        "name": "法兰克福",
+        "played": 14,
+        "wins": 5,
+        "draws": 5,
+        "losses": 4,
+        "gf": 23,
+        "ga": 29,
+        "gd": -6,
+        "points": 20
       },
       {
         "rank": 9,
-        "name": "奥格斯堡",
-        "played": 13,
+        "name": "云达不莱梅",
+        "played": 14,
         "wins": 5,
-        "draws": 3,
+        "draws": 4,
         "losses": 5,
-        "gf": 31,
+        "gf": 25,
         "ga": 25,
-        "gd": 6,
-        "points": 18
+        "gd": 0,
+        "points": 19
       },
       {
         "rank": 10,
+        "name": "科隆",
+        "played": 14,
+        "wins": 4,
+        "draws": 5,
+        "losses": 5,
+        "gf": 22,
+        "ga": 20,
+        "gd": 2,
+        "points": 17
+      },
+      {
+        "rank": 11,
         "name": "斯图加特",
         "played": 13,
         "wins": 5,
@@ -3316,31 +3328,31 @@
         "points": 17
       },
       {
-        "rank": 11,
-        "name": "科隆",
-        "played": 13,
-        "wins": 4,
-        "draws": 4,
-        "losses": 5,
-        "gf": 20,
-        "ga": 18,
-        "gd": 2,
-        "points": 16
-      },
-      {
         "rank": 12,
         "name": "美因茨",
-        "played": 13,
+        "played": 14,
         "wins": 5,
-        "draws": 1,
+        "draws": 2,
         "losses": 7,
-        "gf": 25,
-        "ga": 28,
+        "gf": 27,
+        "ga": 30,
         "gd": -3,
-        "points": 16
+        "points": 17
       },
       {
         "rank": 13,
+        "name": "汉堡",
+        "played": 14,
+        "wins": 5,
+        "draws": 2,
+        "losses": 7,
+        "gf": 14,
+        "ga": 29,
+        "gd": -15,
+        "points": 17
+      },
+      {
+        "rank": 14,
         "name": "霍芬海姆",
         "played": 13,
         "wins": 5,
@@ -3352,27 +3364,15 @@
         "points": 16
       },
       {
-        "rank": 14,
-        "name": "汉堡",
-        "played": 13,
-        "wins": 5,
-        "draws": 1,
-        "losses": 7,
-        "gf": 13,
-        "ga": 28,
-        "gd": -15,
-        "points": 16
-      },
-      {
         "rank": 15,
         "name": "帕德博恩",
-        "played": 13,
+        "played": 14,
         "wins": 3,
         "draws": 4,
-        "losses": 6,
-        "gf": 17,
-        "ga": 21,
-        "gd": -4,
+        "losses": 7,
+        "gf": 19,
+        "ga": 24,
+        "gd": -5,
         "points": 13
       },
       {

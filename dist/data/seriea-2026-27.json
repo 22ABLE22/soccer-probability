@@ -1591,9 +1591,9 @@
       "date": "2026-12-19 01:30",
       "home": "弗罗西诺内",
       "away": "拉齐奥",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 2,
+      "awayGoals": 6,
+      "played": true
     },
     {
       "id": "54470983",
@@ -1601,9 +1601,9 @@
       "date": "2026-12-19 03:45",
       "home": "莱切",
       "away": "国际米兰",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 1,
+      "awayGoals": 5,
+      "played": true
     },
     {
       "id": "54470991",
@@ -1611,9 +1611,9 @@
       "date": "2026-12-19 22:00",
       "home": "萨索洛",
       "away": "帕尔马",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 4,
+      "awayGoals": 1,
+      "played": true
     },
     {
       "id": "54471038",
@@ -1621,9 +1621,9 @@
       "date": "2026-12-20 01:00",
       "home": "AC米兰",
       "away": "科莫",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "played": true
     },
     {
       "id": "54471052",
@@ -1631,9 +1631,9 @@
       "date": "2026-12-20 03:45",
       "home": "罗马",
       "away": "尤文图斯",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 0,
+      "awayGoals": 3,
+      "played": true
     },
     {
       "id": "54470985",
@@ -3931,7 +3931,7 @@
   "model": {},
   "meta": {
     "source": "espn:ita.1",
-    "fetchedAt": "2026-12-17T01:24:16.499Z",
+    "fetchedAt": "2026-12-19T22:58:12.425Z",
     "maxRound": 38,
     "url": "https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings",
     "deductions": [],
@@ -3939,86 +3939,86 @@
       {
         "rank": 1,
         "name": "拉齐奥",
-        "played": 15,
-        "wins": 12,
+        "played": 16,
+        "wins": 13,
         "draws": 3,
         "losses": 0,
-        "gf": 34,
-        "ga": 13,
-        "gd": 21,
-        "points": 39
+        "gf": 40,
+        "ga": 15,
+        "gd": 25,
+        "points": 42
       },
       {
         "rank": 2,
         "name": "国际米兰",
-        "played": 15,
-        "wins": 10,
+        "played": 16,
+        "wins": 11,
         "draws": 4,
         "losses": 1,
-        "gf": 43,
-        "ga": 24,
-        "gd": 19,
-        "points": 34
+        "gf": 48,
+        "ga": 25,
+        "gd": 23,
+        "points": 37
       },
       {
         "rank": 3,
         "name": "AC米兰",
-        "played": 15,
+        "played": 16,
         "wins": 10,
-        "draws": 4,
+        "draws": 5,
         "losses": 1,
-        "gf": 31,
-        "ga": 15,
+        "gf": 32,
+        "ga": 16,
         "gd": 16,
-        "points": 34
+        "points": 35
       },
       {
         "rank": 4,
         "name": "罗马",
-        "played": 15,
+        "played": 16,
         "wins": 10,
         "draws": 3,
-        "losses": 2,
+        "losses": 3,
         "gf": 41,
-        "ga": 14,
-        "gd": 27,
+        "ga": 17,
+        "gd": 24,
         "points": 33
       },
       {
         "rank": 5,
         "name": "科莫",
-        "played": 15,
+        "played": 16,
         "wins": 10,
-        "draws": 2,
+        "draws": 3,
         "losses": 3,
-        "gf": 25,
-        "ga": 13,
+        "gf": 26,
+        "ga": 14,
         "gd": 12,
-        "points": 32
+        "points": 33
       },
       {
         "rank": 6,
-        "name": "弗罗西诺内",
-        "played": 15,
+        "name": "尤文图斯",
+        "played": 16,
         "wins": 8,
         "draws": 3,
-        "losses": 4,
-        "gf": 35,
-        "ga": 26,
-        "gd": 9,
+        "losses": 5,
+        "gf": 27,
+        "ga": 17,
+        "gd": 10,
         "points": 27
       },
       {
         "rank": 7,
-        "name": "尤文图斯",
-        "played": 15,
-        "wins": 7,
+        "name": "弗罗西诺内",
+        "played": 16,
+        "wins": 8,
         "draws": 3,
         "losses": 5,
-        "gf": 24,
-        "ga": 17,
-        "gd": 7,
-        "points": 24
+        "gf": 37,
+        "ga": 32,
+        "gd": 5,
+        "points": 27
       },
       {
         "rank": 8,
@@ -4106,18 +4106,30 @@
       },
       {
         "rank": 15,
-        "name": "莱切",
-        "played": 15,
+        "name": "萨索洛",
+        "played": 16,
         "wins": 4,
-        "draws": 1,
-        "losses": 10,
-        "gf": 14,
-        "ga": 28,
-        "gd": -14,
-        "points": 13
+        "draws": 3,
+        "losses": 9,
+        "gf": 22,
+        "ga": 34,
+        "gd": -12,
+        "points": 15
       },
       {
         "rank": 16,
+        "name": "莱切",
+        "played": 16,
+        "wins": 4,
+        "draws": 1,
+        "losses": 11,
+        "gf": 15,
+        "ga": 33,
+        "gd": -18,
+        "points": 13
+      },
+      {
+        "rank": 17,
         "name": "佛罗伦萨",
         "played": 15,
         "wins": 3,
@@ -4129,31 +4141,7 @@
         "points": 12
       },
       {
-        "rank": 17,
-        "name": "萨索洛",
-        "played": 15,
-        "wins": 3,
-        "draws": 3,
-        "losses": 9,
-        "gf": 18,
-        "ga": 33,
-        "gd": -15,
-        "points": 12
-      },
-      {
         "rank": 18,
-        "name": "帕尔马",
-        "played": 15,
-        "wins": 3,
-        "draws": 2,
-        "losses": 10,
-        "gf": 11,
-        "ga": 26,
-        "gd": -15,
-        "points": 11
-      },
-      {
-        "rank": 19,
         "name": "威尼斯",
         "played": 15,
         "wins": 3,
@@ -4162,6 +4150,18 @@
         "gf": 10,
         "ga": 26,
         "gd": -16,
+        "points": 11
+      },
+      {
+        "rank": 19,
+        "name": "帕尔马",
+        "played": 16,
+        "wins": 3,
+        "draws": 2,
+        "losses": 11,
+        "gf": 12,
+        "ga": 30,
+        "gd": -18,
         "points": 11
       },
       {
