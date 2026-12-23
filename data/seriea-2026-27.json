@@ -1641,9 +1641,9 @@
       "date": "2026-12-20 19:30",
       "home": "佛罗伦萨",
       "away": "博洛尼亚",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 1,
+      "awayGoals": 3,
+      "played": true
     },
     {
       "id": "54471013",
@@ -1651,9 +1651,9 @@
       "date": "2026-12-20 22:00",
       "home": "威尼斯",
       "away": "蒙扎",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "played": true
     },
     {
       "id": "54471035",
@@ -1661,9 +1661,9 @@
       "date": "2026-12-20 22:00",
       "home": "都灵",
       "away": "卡利亚里",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "played": true
     },
     {
       "id": "54471026",
@@ -1671,9 +1671,9 @@
       "date": "2026-12-21 01:00",
       "home": "热那亚",
       "away": "乌迪内斯",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "played": true
     },
     {
       "id": "54471019",
@@ -1681,9 +1681,9 @@
       "date": "2026-12-21 03:45",
       "home": "亚特兰大",
       "away": "那不勒斯",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "played": true
     },
     {
       "id": "54471017",
@@ -3931,7 +3931,7 @@
   "model": {},
   "meta": {
     "source": "espn:ita.1",
-    "fetchedAt": "2026-12-19T22:58:12.425Z",
+    "fetchedAt": "2026-12-23T00:24:57.301Z",
     "maxRound": 38,
     "url": "https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings",
     "deductions": [],
@@ -4023,86 +4023,86 @@
       {
         "rank": 8,
         "name": "博洛尼亚",
-        "played": 15,
-        "wins": 6,
+        "played": 16,
+        "wins": 7,
         "draws": 4,
         "losses": 5,
-        "gf": 19,
-        "ga": 17,
-        "gd": 2,
-        "points": 22
+        "gf": 22,
+        "ga": 18,
+        "gd": 4,
+        "points": 25
       },
       {
         "rank": 9,
         "name": "亚特兰大",
-        "played": 15,
+        "played": 16,
         "wins": 6,
-        "draws": 4,
+        "draws": 5,
         "losses": 5,
-        "gf": 28,
-        "ga": 27,
+        "gf": 30,
+        "ga": 29,
         "gd": 1,
-        "points": 22
+        "points": 23
       },
       {
         "rank": 10,
         "name": "那不勒斯",
-        "played": 15,
+        "played": 16,
         "wins": 5,
-        "draws": 5,
+        "draws": 6,
         "losses": 5,
-        "gf": 20,
-        "ga": 16,
+        "gf": 22,
+        "ga": 18,
         "gd": 4,
-        "points": 20
+        "points": 21
       },
       {
         "rank": 11,
-        "name": "热那亚",
-        "played": 15,
+        "name": "都灵",
+        "played": 16,
         "wins": 5,
-        "draws": 2,
-        "losses": 8,
-        "gf": 15,
+        "draws": 4,
+        "losses": 7,
+        "gf": 22,
         "ga": 25,
-        "gd": -10,
-        "points": 17
+        "gd": -3,
+        "points": 19
       },
       {
         "rank": 12,
-        "name": "卡利亚里",
-        "played": 15,
-        "wins": 5,
-        "draws": 2,
-        "losses": 8,
-        "gf": 11,
-        "ga": 21,
-        "gd": -10,
-        "points": 17
+        "name": "蒙扎",
+        "played": 16,
+        "wins": 6,
+        "draws": 1,
+        "losses": 9,
+        "gf": 26,
+        "ga": 31,
+        "gd": -5,
+        "points": 19
       },
       {
         "rank": 13,
-        "name": "都灵",
-        "played": 15,
-        "wins": 4,
-        "draws": 4,
-        "losses": 7,
-        "gf": 21,
-        "ga": 25,
-        "gd": -4,
-        "points": 16
+        "name": "卡利亚里",
+        "played": 16,
+        "wins": 5,
+        "draws": 2,
+        "losses": 9,
+        "gf": 11,
+        "ga": 22,
+        "gd": -11,
+        "points": 17
       },
       {
         "rank": 14,
-        "name": "蒙扎",
-        "played": 15,
+        "name": "热那亚",
+        "played": 16,
         "wins": 5,
-        "draws": 1,
+        "draws": 2,
         "losses": 9,
-        "gf": 24,
-        "ga": 30,
-        "gd": -6,
-        "points": 16
+        "gf": 15,
+        "ga": 27,
+        "gd": -12,
+        "points": 17
       },
       {
         "rank": 15,
@@ -4131,29 +4131,41 @@
       {
         "rank": 17,
         "name": "佛罗伦萨",
-        "played": 15,
+        "played": 16,
         "wins": 3,
         "draws": 3,
-        "losses": 9,
-        "gf": 20,
-        "ga": 31,
-        "gd": -11,
+        "losses": 10,
+        "gf": 21,
+        "ga": 34,
+        "gd": -13,
         "points": 12
       },
       {
         "rank": 18,
-        "name": "威尼斯",
-        "played": 15,
+        "name": "乌迪内斯",
+        "played": 16,
         "wins": 3,
-        "draws": 2,
+        "draws": 3,
         "losses": 10,
-        "gf": 10,
-        "ga": 26,
-        "gd": -16,
-        "points": 11
+        "gf": 18,
+        "ga": 33,
+        "gd": -15,
+        "points": 12
       },
       {
         "rank": 19,
+        "name": "威尼斯",
+        "played": 16,
+        "wins": 3,
+        "draws": 2,
+        "losses": 11,
+        "gf": 11,
+        "ga": 28,
+        "gd": -17,
+        "points": 11
+      },
+      {
+        "rank": 20,
         "name": "帕尔马",
         "played": 16,
         "wins": 3,
@@ -4163,18 +4175,6 @@
         "ga": 30,
         "gd": -18,
         "points": 11
-      },
-      {
-        "rank": 20,
-        "name": "乌迪内斯",
-        "played": 15,
-        "wins": 2,
-        "draws": 3,
-        "losses": 10,
-        "gf": 16,
-        "ga": 33,
-        "gd": -17,
-        "points": 9
       }
     ]
   }
